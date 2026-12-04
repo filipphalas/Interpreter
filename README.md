@@ -175,4 +175,8 @@ Green is done, amber is next, grey is later.
 2. **Better tokenizer:** decimal numbers and a clear error for unknown characters.
 3. **`print` and comparisons:** `<`, `>`, `==`.
 4. **Control flow:** `if` and `while`.
+<<<<<<< HEAD
 5. **Functions.**
+=======
+5. **Functions.**
+>>>>>>> 3c75d9a2f1361b2405875fd90fc09557fe582416
