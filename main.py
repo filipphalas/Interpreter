@@ -2,5 +2,17 @@ from tokenizer import tokenize
 from parser import parse
 from evaluator import evaluate
 
-print(evaluate(parse(tokenize("(1 + 2) * 3"))))
-print(evaluate(parse(tokenize("12 + 34 * 2"))))
+
+
+while True:
+    text= input('terp>')
+    if text =='exit':
+        break
+    if text == '':
+        continue
+
+    try:
+        result = evaluate(parse(tokenize(text)))
+        print(result)
+    except (SyntaxError, ZeroDivisionError, ValueError) as e:
+        print("Error:", e)
